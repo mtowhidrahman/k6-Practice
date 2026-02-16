@@ -1,0 +1,8 @@
+{
+  "name": "Mama",
+  "job": "QA Engineer",
+  "email": "mama@gmail.com",
+  "experience": 2,
+  "skills": ["Manual Testing", "Automation", "API Testing"],
+  "isActive": true
+}
